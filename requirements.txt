@@ -1,0 +1,8 @@
+fastapi
+python-telegram-bot
+beautifulsoup4
+uvicorn
+python-dotenv
+requests
+pytest
+openai
